@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>来源与许可证 · GamePortal</title>
+<link rel="stylesheet" href="assets/css/app.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%230071e3'/><text x='50' y='68' font-size='54' font-family='sans-serif' font-weight='bold' fill='white' text-anchor='middle'>G</text></svg>">
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav-in">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">G</span>
+      <span class="brand-name">GamePortal<small>游戏商店</small></span>
+    </a>
+    <nav class="nav-links">
+      <a href="index.html#pick">精选</a>
+      <a href="index.html#board">榜单</a>
+      <a href="index.html#all">全部游戏</a>
+      <a href="licenses.html" class="on">来源与许可</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap" style="padding-top:40px">
+  <h1 style="font-size:30px;letter-spacing:-.03em;margin:0 0 10px">来源与许可证</h1>
+  <p style="font-size:15px;color:var(--ink2);max-width:760px;line-height:1.75">
+    本站所有游戏来自本机局域网 <code>games</code> 仓库。自有作品版权归本站作者；
+    开源作品版权归原作者，按其许可证原样分发，本站只做汇总与展示，未修改游戏本体逻辑。
+    <strong>没有收录任何“无许可证 / 保留所有权利”的作品</strong>，也没有把需要编译或依赖引擎的游戏放上来。
+  </p>
+
+  <div style="overflow-x:auto;margin-top:28px">
+    <table class="lic-table">
+      <thead>
+        <tr><th style="width:200px">游戏</th><th style="width:120px">许可证</th><th style="width:180px">作者 / 开发者</th><th>上游仓库</th><th style="width:90px">体积</th></tr>
+      </thead>
+      <tbody id="licBody"></tbody>
+    </table>
+  </div>
+
+  <h2 style="font-size:20px;margin:44px 0 12px">GPL-3.0 作品的特别说明</h2>
+  <p style="font-size:14.5px;color:var(--ink2);line-height:1.8;max-width:760px">
+    本站收录的 GPL-3.0 作品，其<strong>完整源码随页面一同分发</strong>（位于各自 <code>games/&lt;slug&gt;/</code> 目录下，
+    含许可证原文），符合 GPL 对“分发时提供对应源码”的要求。如需再分发，请保留原有许可证与版权声明。
+  </p>
+
+  <h2 style="font-size:20px;margin:36px 0 12px">未收录的作品</h2>
+  <p style="font-size:14.5px;color:var(--ink2);line-height:1.8;max-width:760px">
+    <code>games-src</code> 中还有 17 款只登记或需要本地构建（three.js + Vite、Godot 工程、Meteor 服务端等），
+    以及 4 款无许可证作品（含 <code>goose-catch</code>、<code>racing</code>、<code>virtual-war</code>、<code>aviator</code>），
+    因不满足“公开可分发”或“打开即玩”的条件，本站未上架。
+  </p>
+
+  <p style="margin-top:40px"><a href="index.html" style="color:var(--blue);font-size:14px">← 返回商店</a></p>
+</main>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/common.js"></script>
+<script>
+(function () {
+  var U = window.GPUI, G = window.GP;
+  document.getElementById('licBody').innerHTML = G.games.map(function (g) {
+    return '<tr>' +
+      '<td><a href="' + U.appHref(g) + '" style="color:var(--ink);font-weight:600">' + U.esc(g.name) + '</a>' +
+        '<div style="color:var(--ink3);font-size:12px">' + U.esc(g.en) + '</div></td>' +
+      '<td>' + U.esc(g.licenseText) + '</td>' +
+      '<td>' + U.esc(g.developer) + '</td>' +
+      '<td>' + (g.source ? '<a href="' + g.source + '" target="_blank" rel="noopener">' + U.esc(g.source.replace('https://github.com/', 'github.com/')) + '</a>' : '<span style="color:var(--ink3)">本机自研，无上游</span>') + '</td>' +
+      '<td style="color:var(--ink2)">' + U.fmtSize(g.size) + '</td>' +
+    '</tr>';
+  }).join('');
+})();
+</script>
+</body>
+</html>

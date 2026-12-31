@@ -1,0 +1,250 @@
+{
+  "title": "锈谷小镇",
+  "source": {
+    "kind": "original-code",
+    "authoring": "Original procedural vector artwork",
+    "referenceArticle": "https://www.toutiao.com/article/7720147211027317299/",
+    "referenceNote": "Concept and theme inspiration only; no article imagery is included in delivered artwork."
+  },
+  "seed": 72519,
+  "scenes": [
+    {
+      "id": "day",
+      "width": 2048,
+      "height": 1152,
+      "objects": 74,
+      "bytes": 761347
+    },
+    {
+      "id": "line",
+      "width": 2048,
+      "height": 1152,
+      "objects": 74,
+      "bytes": 475376
+    },
+    {
+      "id": "cartoon",
+      "width": 2048,
+      "height": 1152,
+      "objects": 74,
+      "bytes": 761722
+    },
+    {
+      "id": "paint",
+      "width": 2048,
+      "height": 1152,
+      "objects": 74,
+      "bytes": 754322
+    },
+    {
+      "id": "cyber",
+      "width": 2048,
+      "height": 1152,
+      "objects": 74,
+      "bytes": 742187
+    },
+    {
+      "id": "night",
+      "width": 2048,
+      "height": 1152,
+      "objects": 74,
+      "bytes": 701570
+    },
+    {
+      "id": "snow",
+      "width": 2048,
+      "height": 1152,
+      "objects": 74,
+      "bytes": 738239
+    },
+    {
+      "id": "assets",
+      "width": 2048,
+      "height": 1280,
+      "objects": 16,
+      "bytes": 262208
+    }
+  ],
+  "assets": [
+    {
+      "id": "factory",
+      "name": "齿轮工厂",
+      "type": "factory",
+      "w": 175,
+      "d": 110,
+      "h": 105,
+      "scale": 1,
+      "pivot": "bottom-center, project-specific adjustment required",
+      "technical_checks_passed": true
+    },
+    {
+      "id": "chimney",
+      "name": "工业烟囱",
+      "type": "chimney",
+      "w": 30,
+      "d": 30,
+      "h": 155,
+      "scale": 1.05,
+      "pivot": "bottom-center, project-specific adjustment required",
+      "technical_checks_passed": true
+    },
+    {
+      "id": "shack",
+      "name": "铁皮棚屋",
+      "type": "house",
+      "w": 94,
+      "d": 65,
+      "h": 56,
+      "roof": "roof",
+      "scale": 1.25,
+      "pivot": "bottom-center, project-specific adjustment required",
+      "technical_checks_passed": true
+    },
+    {
+      "id": "woodhouse",
+      "name": "木板房",
+      "type": "house",
+      "w": 72,
+      "d": 64,
+      "h": 62,
+      "roof": "rust",
+      "wood": true,
+      "scale": 1.3,
+      "pivot": "bottom-center, project-specific adjustment required",
+      "technical_checks_passed": true
+    },
+    {
+      "id": "workshop",
+      "name": "维修棚",
+      "type": "workshop",
+      "w": 125,
+      "d": 75,
+      "h": 65,
+      "scale": 1.1,
+      "pivot": "bottom-center, project-specific adjustment required",
+      "technical_checks_passed": true
+    },
+    {
+      "id": "water",
+      "name": "高架水塔",
+      "type": "water",
+      "w": 54,
+      "d": 54,
+      "h": 120,
+      "scale": 1.2,
+      "pivot": "bottom-center, project-specific adjustment required",
+      "technical_checks_passed": true
+    },
+    {
+      "id": "bus",
+      "name": "废旧巴士",
+      "type": "bus",
+      "w": 122,
+      "d": 40,
+      "h": 40,
+      "scale": 1.5,
+      "pivot": "bottom-center, project-specific adjustment required",
+      "technical_checks_passed": true
+    },
+    {
+      "id": "car",
+      "name": "锈蚀小汽车",
+      "type": "car",
+      "w": 63,
+      "d": 32,
+      "h": 27,
+      "scale": 2.1,
+      "pivot": "bottom-center, project-specific adjustment required",
+      "technical_checks_passed": true
+    },
+    {
+      "id": "container",
+      "name": "货运集装箱",
+      "type": "container",
+      "w": 102,
+      "d": 44,
+      "h": 44,
+      "scale": 1.6,
+      "pivot": "bottom-center, project-specific adjustment required",
+      "technical_checks_passed": true
+    },
+    {
+      "id": "tent",
+      "name": "帆布帐篷",
+      "type": "tent",
+      "w": 65,
+      "d": 60,
+      "h": 48,
+      "scale": 1.6,
+      "pivot": "bottom-center, project-specific adjustment required",
+      "technical_checks_passed": true
+    },
+    {
+      "id": "barrel",
+      "name": "燃料桶",
+      "type": "barrel",
+      "w": 20,
+      "d": 20,
+      "h": 28,
+      "scale": 3,
+      "pivot": "bottom-center, project-specific adjustment required",
+      "technical_checks_passed": true
+    },
+    {
+      "id": "crate",
+      "name": "木箱",
+      "type": "crate",
+      "w": 27,
+      "d": 25,
+      "h": 27,
+      "scale": 2.8,
+      "pivot": "bottom-center, project-specific adjustment required",
+      "technical_checks_passed": true
+    },
+    {
+      "id": "sign",
+      "name": "空白木招牌",
+      "type": "sign",
+      "w": 53,
+      "d": 9,
+      "h": 47,
+      "scale": 2.5,
+      "pivot": "bottom-center, project-specific adjustment required",
+      "technical_checks_passed": true
+    },
+    {
+      "id": "fence",
+      "name": "木质围栏",
+      "type": "fence",
+      "w": 75,
+      "d": 7,
+      "h": 25,
+      "scale": 2.1,
+      "pivot": "bottom-center, project-specific adjustment required",
+      "technical_checks_passed": true
+    },
+    {
+      "id": "rock",
+      "name": "峡谷岩石",
+      "type": "rock",
+      "w": 65,
+      "d": 55,
+      "h": 45,
+      "scale": 1.8,
+      "pivot": "bottom-center, project-specific adjustment required",
+      "technical_checks_passed": true
+    },
+    {
+      "id": "flowers",
+      "name": "野草与小花",
+      "type": "flowers",
+      "w": 50,
+      "d": 35,
+      "h": 22,
+      "scale": 3,
+      "pivot": "bottom-center, project-specific adjustment required",
+      "technical_checks_passed": true
+    }
+  ],
+  "productionStatus": "Artwork prototype; not tested in a game engine."
+}

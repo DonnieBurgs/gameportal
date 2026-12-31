@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>锈谷小镇 · 场景档案</title>
+<link rel="stylesheet" href="源码/style.css">
+</head>
+<body>
+<header class="topbar">
+ <a class="brand" href="index.html" aria-label="锈谷小镇首页"><span class="brand-icon">✳</span><span>锈谷<span class="brand-en">RUSTVALE</span></span></a>
+ <div class="top-meta"><span class="status-dot"></span>场景与素材档案<span class="divider">/</span>VOL. 001</div>
+ <a class="primary-button" href="harvest.html" style="margin-left:auto">开始收割 →</a><a class="quiet-button" href="game.html">五夜之光</a><button class="quiet-button help-button" id="helpButton" aria-expanded="false" style="margin-left:0">使用说明 <span>↗</span></button>
+</header>
+<div class="workspace">
+ <aside class="sidebar">
+  <div class="project-label">废土 · 蒸汽朋克 · 等距插画</div>
+  <h1>峡谷深处的<br>齿轮与烟火<span>。</span></h1>
+  <p class="intro">锈铁、沙地与一点新生。<br>同一座小镇的八份视觉档案。</p>
+  <div class="section-label">场景版本 <span>08</span></div>
+  <nav id="modeNav" aria-label="切换场景版本"></nav>
+  <div class="sidebar-bottom"><span class="tiny-cross">＋</span><p>一套布局，多种表达。<br>所有场景共用相同建筑坐标。</p></div>
+ </aside>
+ <main>
+  <div class="scene-heading"><div><div class="eyebrow" id="sceneEyebrow">LIGHT & MATERIAL / 01</div><h2 id="sceneTitle">暖阳废土 <span>Golden hour</span></h2></div><div class="export-actions"><button id="exportSvg" class="quiet-button">↓ SVG</button><button id="exportPng" class="primary-button">导出 PNG <span>↗</span></button></div></div>
+  <div class="art-area" id="artArea">
+   <div class="art-viewport" id="viewport"><div class="art-transform" id="artTransform"><img id="art" alt="暖阳下的废土蒸汽朋克小镇"><div class="compare-base" id="compareBase"><img id="baseArt" alt="白昼原景对照"></div><div class="compare-line" id="compareLine"><span>↔</span></div></div><span class="scene-badge" id="sceneBadge">日照 / 16:9</span><span class="compare-label" id="compareLabel">左：白昼原景　右：当前版本</span><input id="compareRange" class="compare-range" type="range" min="0" max="100" value="50" aria-label="拖动比较分界线" hidden></div>
+   <div class="asset-grid" id="assetGrid" hidden></div>
+   <div class="canvas-toolbar"><span class="canvas-caption" id="canvasCaption"><i></i>固定视角 · 原创程序绘制</span><div class="view-controls"><button id="compareButton" class="toolbar-button" aria-pressed="false">◧ 对照原景</button><span class="toolbar-divider"></span><button class="toolbar-button zoom-button" id="zoomOut" aria-label="缩小">−</button><output id="zoomValue">100%</output><button class="toolbar-button zoom-button" id="zoomIn" aria-label="放大">＋</button><button id="resetView" class="toolbar-button" aria-label="适应画布">适应</button><button id="fullscreenButton" class="toolbar-button" aria-label="全屏预览">⤢</button></div></div>
+  </div>
+  <section class="scene-notes"><div><span class="note-label">场景札记</span><p id="sceneDescription"></p></div><dl><div><dt>输出画幅</dt><dd id="sizeValue">2048 × 1152</dd></div><div><dt>场景元素</dt><dd id="objectCount">—</dd></div><div><dt>布局种子</dt><dd>72519 <span class="locked">固定</span></dd></div></dl></section>
+  <div class="variants-heading"><span>光影与笔触</span><span>选择下方缩略图切换</span></div>
+  <div class="filmstrip" id="filmstrip" aria-label="场景缩略图"></div>
+  <footer><span>RUSTVALE · ORIGINAL SCENE COLLECTION</span><span>可离线打开 / 无需 API</span></footer>
+ </main>
+</div>
+<dialog id="assetDialog"><div class="dialog-heading"><div><span class="eyebrow">OBJECT STUDY</span><h2 id="assetName"></h2></div><button id="closeAsset" class="quiet-button" aria-label="关闭素材详情">✕</button></div><div class="asset-preview checker"><img id="assetPreview" alt="独立透明素材"></div><p class="asset-detail">透明背景 · 512 × 512 · 与场景共用绘制源</p><div class="dialog-actions"><button id="assetSvg" class="quiet-button">下载 SVG</button><button id="assetPng" class="primary-button">下载透明 PNG ↗</button></div></dialog>
+<dialog id="helpDialog"><div class="dialog-heading"><h2>打开，切换，带走。</h2><button id="closeHelp" class="quiet-button" aria-label="关闭说明">✕</button></div><p>左侧选择八种版本；“对照原景”可拖动分界线查看同一位置的变化。</p><p>放大后可按住画面拖动；“适应”恢复视角。导出始终保存完整画幅。</p><p>“元素拆分”里有 16 种独立素材，点击即可下载透明 PNG 或 SVG。所有成品也已保存在同目录的“场景图”和“独立素材”文件夹。</p><p>这些是原创代码绘制的等距插画，不是 AI 渲染图。适合作为美术原型和可编辑素材；用于正式游戏时仍需按项目设置尺寸与锚点。</p></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="源码/scene.js"></script><script src="源码/app.js"></script>
+</body>
+</html>

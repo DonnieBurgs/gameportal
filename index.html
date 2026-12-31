@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#fbfbfd">
+<title>GamePortal · 打开就能玩的小游戏商店</title>
+<meta name="description" content="像逛 App Store 一样挑小游戏：精选、分类、榜单、详情页，点开就地开玩，不用下载安装。">
+<link rel="stylesheet" href="assets/css/app.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%230071e3'/><text x='50' y='68' font-size='54' font-family='sans-serif' font-weight='bold' fill='white' text-anchor='middle'>G</text></svg>">
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav-in">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">G</span>
+      <span class="brand-name">GamePortal<small>游戏商店</small></span>
+    </a>
+    <nav class="nav-links">
+      <a href="#pick" class="on">精选</a>
+      <a href="#board">榜单</a>
+      <a href="#cats">分类</a>
+      <a href="#all">全部游戏</a>
+      <a href="licenses.html">来源与许可</a>
+    </nav>
+    <div class="search">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg>
+      <input id="q" type="search" placeholder="搜索游戏、类型、标签" autocomplete="off" aria-label="搜索游戏">
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <!-- 今日精选 -->
+  <a class="hero" id="hero" href="#"><span class="hero-veil"></span></a>
+
+  <!-- 搜索结果（默认隐藏） -->
+  <section id="resultSec" class="section" hidden>
+    <div class="section-head"><h2 id="resultTitle">搜索结果</h2><a class="more" href="#" id="clearQ">清除搜索</a></div>
+    <div class="all-grid" id="resultGrid"></div>
+  </section>
+
+  <!-- 内容区 -->
+  <div id="homeMain">
+    <div id="rails"></div>
+
+    <section class="section" id="board">
+      <div class="section-head">
+        <h2>编辑榜单</h2>
+        <a class="more" href="#all">全部游戏 ›</a>
+      </div>
+      <p class="section-sub">按编辑评分排序，不代表销量——这里没有销量。</p>
+      <div class="board" id="boardList"></div>
+    </section>
+
+    <section class="section" id="cats">
+      <div class="section-head"><h2>按分类逛</h2><a class="more" href="#all">全部游戏 ›</a></div>
+      <div class="cats" id="catGrid"></div>
+    </section>
+
+    <section class="section" id="all">
+      <div class="section-head">
+        <h2>全部游戏</h2>
+        <span class="more" id="allCount"></span>
+      </div>
+      <div class="chips" id="filterChips"></div>
+      <div class="all-grid" id="allGrid"></div>
+    </section>
+  </div>
+
+  <footer class="foot">
+    <div class="row">
+      <div>
+        <strong style="color:var(--ink);font-size:13px">GamePortal</strong> ·
+        内容取自本机局域网 games 仓库，共 <span id="footCount">16</span> 款作品 ·
+        更新于 2026-12-31
+      </div>
+      <div>
+        <a href="licenses.html">来源与许可证</a> ·
+        <a href="#all">全部游戏</a>
+      </div>
+    </div>
+    <div style="margin-top:14px;max-width:720px">
+      所有游戏都在浏览器里直接运行，不需要安装。开源作品的版权归原作者，按各自许可证分发，
+      本站仅做汇总展示；自有作品的版权归本站作者。
+    </div>
+  </footer>
+</main>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/common.js"></script>
+<script src="assets/js/home.js"></script>
+</body>
+</html>

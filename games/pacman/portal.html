@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
+<title>吃豆人 · Pac-Man</title>
+<!--
+  托管包装页：只承载游戏本体（canvas + game.js + index.js）。
+  原 index.html 是作者个人站点的作品页，内含“非本域名则跳转回 passer-by.com、
+  若在 iframe 中则跳出框架”的脚本，无法直接在门户内嵌运行；
+  因此这里移除了外层站点导航/介绍区，游戏脚本与逻辑未做任何改动。
+  原作者：HaoLe Zheng（mumuy/pacman，MIT）
+-->
+<style>
+  html,body{margin:0;height:100%;background:#000;overflow:hidden}
+  body{display:flex;align-items:center;justify-content:center}
+  canvas{
+    display:block;background:#000;
+    width:min(100vw,calc(100vh * 1.5));
+    height:auto;
+    aspect-ratio:960 / 640;
+    outline:0;
+  }
+  .hint{
+    position:fixed;left:50%;bottom:10px;transform:translateX(-50%);
+    color:rgba(255,255,255,.5);font:12px/1.6 system-ui,"PingFang SC",sans-serif;
+    pointer-events:none;user-select:none;
+  }
+</style>
+</head>
+<body>
+  <canvas id="canvas" width="960" height="640">当前浏览器不支持画布</canvas>
+  <div class="hint">方向键移动 · 空格暂停</div>
+  <script src="static/script/game.js"></script>
+  <script src="static/script/index.js"></script>
+  <script>
+    // 原页面里画布节点叫 #canvas，脚本内部按 id 取用；这里补齐音频节点预设
+    (function () {
+      var c = document.getElementById('canvas');
+      c.setAttribute('tabindex', '0');
+      c.focus();
+      document.addEventListener('click', function () { c.focus(); });
+    })();
+  </script>
+</body>
+</html>
